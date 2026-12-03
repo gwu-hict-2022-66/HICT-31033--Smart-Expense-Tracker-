@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SmartExpenseTracker" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#8CB8FF</item>
+        <item name="colorOnPrimary">#102C51</item>
+        <item name="colorSecondary">#A9CCFF</item>
+        <item name="colorOnSecondary">#102C51</item>
+        <item name="colorSurface">#171C24</item>
+        <item name="colorOnSurface">#E7ECF5</item>
+        <item name="android:colorBackground">#10141B</item>
+    </style>
+</resources>

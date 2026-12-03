@@ -1,0 +1,11 @@
+<resources>
+    <color name="income_green">#73D99C</color>
+    <color name="expense_red">#FF8A80</color>
+    <color name="warning_orange">#FFB74D</color>
+    <color name="income_card">#183D2A</color>
+    <color name="expense_card">#4B2525</color>
+    <color name="input_stroke">#665E9BD7</color>
+    <color name="report_chart_text">#E7ECF5</color>
+    <color name="profile_avatar">#233C5E</color>
+    <color name="profile_avatar_icon">#A9CCFF</color>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "607864893209",
+    "project_id": "smartexpense-tracker-68c25",
+    "storage_bucket": "smartexpense-tracker-68c25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607864893209:android:1bf355e0ec7e2739439f88",
+        "android_client_info": {
+          "package_name": "com.example.smartexpensetracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "607864893209-es1nl80svhu7qpgcha9f89q5r3f0avv0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe_8ISLYB2q3VgDPuQylRgFge5MzIbq-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "607864893209-es1nl80svhu7qpgcha9f89q5r3f0avv0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
